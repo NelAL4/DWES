@@ -22,10 +22,11 @@
         $finde["D"]="Domingo";
 
         $mix = [];
-        $mix = [0]= "cadena";
-        $mix = [1] = 1;
-        $mix = [2] = 1.5;
-        $mix = ["tres"] = 3;
+        $mix[0]= "cadena";
+        $mix[1] = 1;
+        $mix[2] = 1.5;
+        $mix[3] = 3;
+        print_r($mix)
             
     ?>
 </body>

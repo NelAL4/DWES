@@ -7,7 +7,7 @@
 <?php
  //Comentario de una linea
  
-    $nombre = "José María"
+    $nombre = "José María";
     echo $nombre;
 
 ?>

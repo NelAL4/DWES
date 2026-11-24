@@ -3,7 +3,7 @@
 $nombre = $_GET['nombre'];  //get no son buenas practicas
                             //gettea el elemento con valor "nombre" de quien referencie este php
 */
-   
+
 
 /*  
     1. Recogida de datos
@@ -11,7 +11,7 @@ $nombre = $_GET['nombre'];  //get no son buenas practicas
         a)Seguridad: evitamos la inyeccion de código malicioso
         b)Precisión: aseguramos que los datos son correctos y completos
         c)Mejora la experiencia de nuestros/as usuarios/as:
-          Permite identidicar los errores antes de enciar el formulario
+        Permite identidicar los errores antes de enciar el formulario
     2.1. Validacion básica: comprobamos que los valores que tiene que introducir están rellenos
 
 */
@@ -34,6 +34,7 @@ $usuario =htmlspecialchars($_POST['usuario']); //metodo clave
 
 //  2.4. Validación en la subida de archivos
 //          a) verificar el tipo de archivo enviado
+$archivo=$_FILES['archivo'];
 $tiposdearchivopermitidos=['image/jpeg', 'image/png'];
 if (!in_array($archivo['type'], $tiposdearchivopermitidos)) {
     echo "tipo de archivo no permitido";

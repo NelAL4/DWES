@@ -8,7 +8,7 @@
 <body>
     <?php
     //El dato por defecto debe ser String
-    $nota="4";  //int
+    $nota="7";  //int
     $notaInt=6; //sttring
     $resultado = match ($nota) {
         0 => "Suspenso",
